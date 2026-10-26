@@ -1,6 +1,7 @@
 ## Salve meu Mano! ou Mana!
 
-Sou o Rodrigo, tenho 16 anos e estou cursando Análise e Desenvolvimento de Sistemas na ETEC Professor Camargo Aranha. Procurando ingressar no mercado de trabalho da tecnologia! **DAMN**
+Rodrigo, 16 anos 
+Estou cursando *Análise e Desenvolvimento de Sistemas* na *ETEC Professor Camargo Aranha*. Procurando ingressar no mercado de trabalho da tecnologia! 
 
 ## Aprimorando conhecimento em:
 
